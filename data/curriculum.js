@@ -154,7 +154,8 @@ window.CURRICULUM = {
         ['p3-ing-body', 'My body', 'Le parti del corpo'],
         ['p3-ing-clothes', 'Clothes', 'I vestiti e il tempo atmosferico'],
         ['p3-ing-house', 'My house', 'Le stanze e gli arredi; there is / there are'],
-        ['p3-ing-can', 'I can…', 'Abilità: can / can\'t']
+        ['p3-ing-can', 'I can…', 'Abilità: can / can\'t'],
+        ['p3-ing-feelings', 'Feelings', 'Le emozioni: How are you? I\'m happy']
       ],
       tec: [
         ['p3-tec-coding-blocchi', "Programmare a blocchi", "Sequenze e cicli"],
@@ -1132,7 +1133,7 @@ window.CURRICULUM = {
     'p3-sci-catene-alimentari', 'p3-sto-storia-della-terra', 'p3-sto-linea-tempo', 'p3-sto-primi-uomini',
     'p3-sto-paleolitico', 'p3-sto-neolitico', 'p3-sto-eta-metalli', 'p3-geo-paesaggi',
     'p3-geo-mare-coste', 'p3-geo-punti-cardinali', 'p3-geo-fiumi-laghi', 'p3-geo-carte',
-    'p3-ing-body', 'p3-ing-clothes', 'p3-ing-house', 'p3-ing-can',
+    'p3-ing-body', 'p3-ing-clothes', 'p3-ing-house', 'p3-ing-can', 'p3-ing-feelings',
     'p3-tec-coding-blocchi', 'p3-tec-disegno-misura', 'p4-ita-pronomi', 'p4-ita-modi-verbo',
     'p4-ita-complementi', 'p4-ita-testo-narrativo', 'p4-ita-poesia', 'p4-ita-riassunto',
     'p4-mat-grandi-numeri', 'p4-mat-frazioni', 'p4-mat-numeri-decimali', 'p4-mat-divisioni-due-cifre',

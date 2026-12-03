@@ -96,6 +96,7 @@ CURRICULUM_I18N.en = {
   "p3-ing-clothes": ["Clothes","Clothes and the weather"],
   "p3-ing-house": ["My house","Rooms and furniture; there is / there are"],
   "p3-ing-can": ["I can…","Abilities: can / can't"],
+  "p3-ing-feelings": ["Feelings","Emotions: How are you? I'm happy"],
   "p3-tec-coding-blocchi": ["Block programming","Sequences and loops"],
   "p3-tec-disegno-misura": ["Drawing and measuring","Ruler, set square and projects"],
   "p4-ita-pronomi": ["Pronouns","Personal, possessive, demonstrative"],
