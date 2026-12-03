@@ -96,6 +96,7 @@ CURRICULUM_I18N.ru = {
   "p3-ing-clothes": ["Clothes","Одежда и погода"],
   "p3-ing-house": ["My house","Комнаты и мебель; there is / there are"],
   "p3-ing-can": ["I can…","Умения: can / can't"],
+  "p3-ing-feelings": ["Feelings","Эмоции: How are you? I'm happy"],
   "p3-tec-coding-blocchi": ["Программирование блоками","Последовательности и циклы"],
   "p3-tec-disegno-misura": ["Чертим и измеряем","Линейка, угольник и проекты"],
   "p4-ita-pronomi": ["Местоимения","Личные, притяжательные, указательные"],

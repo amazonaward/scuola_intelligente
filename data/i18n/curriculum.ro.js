@@ -96,6 +96,7 @@ CURRICULUM_I18N.ro = {
   "p3-ing-clothes": ["Clothes","Hainele și vremea"],
   "p3-ing-house": ["My house","Camerele și mobila; there is / there are"],
   "p3-ing-can": ["I can…","Abilități: can / can't"],
+  "p3-ing-feelings": ["Feelings","Emoțiile: How are you? I'm happy"],
   "p3-tec-coding-blocchi": ["Programare cu blocuri","Secvențe și bucle"],
   "p3-tec-disegno-misura": ["Desenăm și măsurăm","Rigla, echerul și proiectele"],
   "p4-ita-pronomi": ["Pronumele","Personale, posesive, demonstrative"],
